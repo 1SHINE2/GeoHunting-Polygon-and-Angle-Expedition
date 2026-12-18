@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output (root index.html is the published single-file build)
+dist/
+
+# Local development reference assets & documents
+Inspo Images/
+Instructional Material - Manipulative Learning Geometry (3).pdf
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
